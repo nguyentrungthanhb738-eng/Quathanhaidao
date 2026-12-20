@@ -1,1 +1,1 @@
-# Quathanhaidao by trthanhdz
+# Quathanhaidao
